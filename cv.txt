@@ -1,0 +1,109 @@
+AHMED MANGACH
+DATA ANALYTICS & ARTIFICIAL INTELLIGENCE STUDENT
++212 661 20 47 97 | mangachahmed@gmail.com | [LinkedIn Profile] | [GitHub Profile] | [Portfolio Website]
+
+PROFESSIONAL SUMMARY
+Second-year Master's student in Data Analytics and Artificial Intelligence at Université Ibn Zohr, Agadir. Seeking a final-year internship in Data Science and AI. Passionate about data analysis, machine learning, and computer vision. Eager to contribute to innovative projects in a dynamic team, leveraging strong technical skills and a proven track record in diverse projects.
+
+PROFESSIONAL EXPERIENCE
+Internship - Network Security with Fortigate
+MPE Technologie, Casablanca, Morocco
+April 2024 - May 2024
+- Designed and implemented a comprehensive network security strategy using Fortigate firewalls
+- Configured advanced firewall settings, reducing potential security breaches by 40% through optimized policies
+- Collaborated with IT team to enhance overall cybersecurity posture
+
+Technical Internship - IPCOP Firewall
+Trust Tech, Marrakech, Morocco
+May 2023 - June 2023
+- Installed and configured IPCOP firewall to secure network infrastructure for a client
+- Deployed fiber optic connection for an international congress, ensuring seamless connectivity for 500+ attendees
+- Troubleshot network issues, improving system uptime by 25%
+
+ACADEMIC BACKGROUND
+Master's in Data Analytics and Artificial Intelligence
+Université Ibn Zohr, Agadir, Morocco
+2024 - 2026 (Expected Graduation)
+- GPA: 3.8/4.0
+- Relevant Coursework: Advanced Machine Learning, Deep Learning, Computer Vision, Big Data Analytics
+
+Professional License in Computer Science and Applied Mathematics
+Faculté Polydisciplinaire, El Jadida, Morocco
+2021 - 2023
+- GPA: 3.7/4.0
+- Focused on mathematical foundations for data science
+
+BTS in Computer Systems and Networks
+Lycée Mohammed V, Essaouira, Morocco
+2019 - 2021
+- Specialized in network administration and cybersecurity
+
+KEY PROJECTS
+Snake Game with Deep Reinforcement Learning
+2024
+- Developed an AI agent using PyTorch and OpenAI Gym that learns optimal strategies in Snake game
+- Achieved 95% win rate after 10,000 training episodes; improved decision-making efficiency by 50%
+- GitHub: [Link to Repository]
+
+Football Detection with YOLOv8
+2024
+- Built a computer vision system for real-time football detection using YOLOv8 and OpenCV
+- Processed 10,000+ images with 92% accuracy; reduced false positives by 30%
+- Demo: [Link to Video/Demo]
+
+Smart Agricultural Reservoir Monitoring (IoT)
+2023
+- Designed an IoT network for monitoring water levels in agricultural reservoirs
+- Integrated sensors with Raspberry Pi and cloud analytics, reducing water waste by 25%
+- GitHub: [Link to Repository]
+
+Port Scan Detection using Machine Learning
+2023
+- Created a ML model to detect network port scans using Scikit-learn and feature engineering
+- Achieved 98% detection accuracy on test dataset of 50,000 network logs
+- GitHub: [Link to Repository]
+
+Reddit Sentiment Analysis Pipeline (Big Data)
+2023
+- Built a big data pipeline using Apache Spark for real-time sentiment analysis on Reddit posts
+- Processed 1M+ posts daily, with 85% sentiment classification accuracy
+- GitHub: [Link to Repository]
+
+Language Translation System (Deep Learning)
+2022
+- Developed a neural machine translation model using TensorFlow for English-French translation
+- BLEU Score: 0.75 on test set; outperformed baseline by 20%
+- GitHub: [Link to Repository]
+
+TECHNICAL SKILLS
+Programming Languages: Python (Advanced), R (Intermediate), MATLAB (Intermediate), C (Basic)
+Machine Learning & AI: TensorFlow, Keras, PyTorch, Scikit-learn, OpenCV, NLTK
+Data Science: Pandas, NumPy, Matplotlib, Seaborn, Plotly, Jupyter Notebook
+Web Development: HTML, CSS, JavaScript, Flask, Django, Bootstrap
+Databases: MySQL, Oracle, SQL, MongoDB
+Systems & Networks: Windows Server, Linux, LDAP, Apache, Docker
+Tools: Git, GitHub, Jupyter, VS Code, Power BI, Tableau
+
+CERTIFICATIONS
+- Power BI Data Analyst Certification (In Progress)
+- MATLAB Image Processing Onramp (Completed)
+- Google Data Analytics Professional Certificate (Planned)
+
+LANGUAGES
+- Arabic: Native
+- French: Professional Proficiency
+- English: Intermediate (TOEIC: 750/990)
+
+PROFESSIONAL INTERESTS
+- Staying updated with latest AI and Big Data trends through conferences and online courses
+- Contributing to open-source projects on GitHub
+- Sports: Football enthusiast, regular fitness routine
+- Reading: Technical books on AI and data science
+
+AWARDS & ACHIEVEMENTS
+- Dean's List: Top 10% of class in Master's program
+- Hackathon Winner: 2nd Place in AI Innovation Challenge (2024)
+- Scholarship Recipient: Merit-based scholarship for academic excellence
+
+REFERENCES
+Available upon request.
